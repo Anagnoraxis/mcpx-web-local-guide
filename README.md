@@ -4,7 +4,7 @@
 
 这份教程由作者与 AI 共同整理，面向希望在 ChatGPT 或 Claude 网页中读写自己电脑文件、运行明确命令的普通用户。核对日期：2026-11-18。
 
-**v0.1.0 · 教程首版**：[博客阅读版](https://anagnoraxis.com/builds/mcpx-web-local-windows/) · [下载 Release](https://github.com/7yedeng/mcpx-web-local-guide/releases/tag/v0.1.0) · [来源与借鉴说明](ACKNOWLEDGEMENTS.md)。
+**v0.1.0 · 教程首版**：[博客阅读版](https://anagnoraxis.com/builds/mcpx-web-local-windows/) · [下载 Release](https://github.com/anagnoraxis/mcpx-web-local-guide/releases/tag/v0.1.0) · [来源与借鉴说明](ACKNOWLEDGEMENTS.md)。
 
 电脑上运行 MCPX，网页通过自定义连接器调用它。网页模型负责理解你的要求，本机工具负责执行。直接工具路线无需再启动本机 Codex 模型；网页对话仍受对应平台的账号权限、用量和服务规则约束。
 

@@ -178,6 +178,6 @@
 
 本实例已验证 Claude Free 的直接读写和命令执行，并核对了两端当前入口、ChatGPT 示例表单、已有连接与 Claude 工具权限。ChatGPT 的写入成功截图来自历史隔离测试。全新 Windows 安装、手机端、当前 ChatGPT 账号的新建授权和写入全流程没有在本文中重新实测；这不影响按步骤阅读，但不能把它们当作已经通过的验收。各图片的覆盖范围见 [截图说明](docs/screenshots.md)。
 
-GitHub 教程首版为 [mcpx-web-local-guide v0.1.0](https://github.com/7yedeng/mcpx-web-local-guide/releases/tag/v0.1.0)，原创内容采用 [MIT License](LICENSE)。最初上游、其他参考方案及借鉴范围见[致谢与来源](ACKNOWLEDGEMENTS.md)和[第三方说明](THIRD_PARTY_NOTICES.md)。
+GitHub 教程首版为 [mcpx-web-local-guide v0.1.0](https://github.com/anagnoraxis/mcpx-web-local-guide/releases/tag/v0.1.0)，原创内容采用 [MIT License](LICENSE)。最初上游、其他参考方案及借鉴范围见[致谢与来源](ACKNOWLEDGEMENTS.md)和[第三方说明](THIRD_PARTY_NOTICES.md)。
 
 源码与产品规则来源见 [来源与验证范围](docs/sources-and-validation.md)。MCPX 原项目作者保留原项目权利；本教程由作者与 AI 共同整理。
